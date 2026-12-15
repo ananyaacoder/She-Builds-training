@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function input()
+        {
+            n1= Number(prompt("Enter the first number"))
+            n2= Number(prompt("Enter the second number"))
+            operator= prompt("Enter the operation to be performed using operators")
+
+        }
+        input();
+        function calculator(n1, n2, operator)
+        {
+            switch(operator)
+        {
+            case '+':
+                var c= addition(n1, n2, operator);
+                document.write("Output is: "+c)
+                break;
+            case '-':
+                var c= subtraction(n1, n2, operator);
+                document.write("Output is: "+c)
+                break;
+            case '*':
+                var c= multiplication(n1, n2, operator);
+                document.write("Output is: "+c)
+                break;
+            case '/':
+                var c= division(n1, n2, operator);
+                document.write("Output is: "+c)
+                break;
+            default:
+                var c= addition(n1, n2, operator);
+                document.write("Output is: "+c)
+        }
+    }
+        function addition(n1, n2, operator)
+        {
+            return n1+n2;
+        }
+        function subtraction(n1, n2, operator)
+        {
+            if(n1>n2)
+        {
+            return n1-n2;
+        }
+        else{
+            return n2-n1;
+        }
+        }
+        function multiplication(n1, n2, operator)
+        {
+            return n1*n2;
+        }
+        function division(n1, n2, operator)
+        {
+            
+            return parseFloat(n1/n2);
+        }
+        function display()
+        {
+            calculator(n1, n2, operator);
+        }
+        display();
+    </script>
+</body>
+</html>

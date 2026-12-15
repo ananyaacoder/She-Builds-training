@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        alert("Enter 10 numbers")
+        var max=-Infinity
+        var min=Infinity
+        for(i=0;i<10;i++)
+    {
+        p= parseInt(prompt("Enter the number"))
+          maximum(p);
+        minimum(p);
+    }
+    function maximum(p)
+    {
+        if(p>max)
+    {
+        max=p
+        
+    }
+    return max;
+    }
+    function minimum(p)
+    {
+        if(p<min)
+    {
+        min=p
+    }
+    return min;
+    }
+    function display()
+    {
+      
+        document.write("Maximum number is: "+max)
+        
+        document.write("<br> Minimum number is: "+min)
+    }
+    display();
+    </script>
+</body>
+</html>

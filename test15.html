@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    button{
+        background-color: aquamarine;
+        border: 1px solid rgb(58, 58, 87);
+        border-radius: 20px;
+
+    }
+    input{
+        background-color: rgb(37, 65, 66);
+        border: 1px solid rgb(68, 34, 41);
+        color: aliceblue;
+        border-radius: 20px;
+    }
+</style>
+<body>
+    <script>
+        function hello(){
+            alert("Hello World!")
+        }
+        function hello1(name)
+        {
+            alert("Greetings to "+name)
+            document.write("Greetings "+name )
+        }
+    </script>
+    <button type="button" onclick="hello()">Click me</button>
+    <input type="button" onclick="hello1('Ananya Agarwal')" value="button1">
+</body>
+</html>

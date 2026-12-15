@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function interest(p,r,t)
+        {
+            
+            return (p*r*t)/100;
+
+        }
+        var i= interest(prompt("Enter principle"),
+            prompt("Enter rate"),
+            prompt("Enter time"));
+            document.write("Interest is: "+i)
+            console.info("Interest is: "+i)
+            
+function interest2()
+        {
+            var p= prompt("Enter principle")
+            var r= prompt("Enter rate")
+            var t= prompt("Enter time")
+            return (p*r*t)/100;
+
+        }
+var j= interest2();
+            document.write("Interest 2 is: "+j)
+            console.info("Interest 2 is: "+j)
+    </script>
+</body>
+</html>

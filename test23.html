@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .col{
+            width:50%;
+            margin: 20px;
+            padding: 20px;
+            background-color: rgb(28, 28, 71);
+            color: antiquewhite;
+            border: 1px solid white;
+            border:1px dashed white;
+        }
+    </style>
+</head>
+
+    
+    <script>
+    var fruits=['mango', 'watermelon', 'banana']
+    function fruits1()
+    {
+        var s="<ol>"
+            for(const element of fruits)
+        {
+            s=s+"<li>"+element+"</li>"
+        }
+        s=s+"<ol>"
+            console.log(s)
+            document.getElementById('id1').innerHTML=s;
+        
+    }
+    function add(){
+        fruits.push(document.getElementById("id2").value)
+        fruits1()
+    }
+    function remove()
+    {
+       fruits.pop()
+       fruits1()
+    }
+    function reverse()
+    {
+       fruits.reverse();
+       fruits1();
+    }
+    function deletekey()
+    {
+        var c= fruits.indexOf(document.getElementById("id2").value)
+        if(c!==-1)
+    {
+        fruits.splice(c, 1);
+        fruits1();
+    }
+    else{
+        alert("Fruit not found");
+    }
+    }
+   
+    function fsort()
+    {
+      fruits.sort()
+      fruits1()
+    }
+    </script>
+<body onload="fruits1();">
+    <div class="col">
+
+
+        <div>Enter fruit <input type="text" id="id2"></div>
+
+
+        <button onclick="add();">add</button>
+        
+        <button onclick="remove();">remove</button>
+        
+        <button onclick="deletekey();">delete given</button>
+        
+        <button onclick="reverse();">reverse</button>
+        
+        <button onclick="fsort();">sort</button>
+        </div>
+
+
+    <div id="id1" class="col"></div>
+
+
+
+</body>
+</html>

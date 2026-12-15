@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const ar1=[11, 22, 33, 44, 55]
+        console.log(ar1)
+
+        ar2=ar1.map(function(a){
+            return a*a
+        })
+        console.log(ar2)
+        //using arrow function
+        ar3=ar1.map((a)=> a*a)
+        console.log(ar3)
+
+        //sorting
+        ar1.sort(function(a,b){
+            return a-b
+        })
+        console.log('sorted in ascending order'+ar1)
+        //using arrow funciton
+        ar1.sort((a,b)=> b-a)
+        console.log('sorted in descending order'+ar1)
+    </script>
+</body>
+</html>

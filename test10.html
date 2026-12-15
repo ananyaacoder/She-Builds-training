@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var ar1=[1, 2, 3, 4, 5]
+        var ar2= new Array(11, 22, 33, 44, 55)
+        var ar3= ar1.concat(ar2)
+        document.write('Array 1: '+ar1)
+        document.write('<br>Array 2: '+ar2)
+        document.write('<br>Array 3: '+ar3)
+document.write("<br>")
+        for(i=0; i<ar1.length; i++)
+    {
+        document.write(ar1[i]+", ")
+    }
+document.write("<br>")
+    for(key in ar2)
+    {
+        document.write(ar2[key]+", ")
+    }
+    document.write("<br>")
+    for(j of ar3)
+    {
+        document.write(j+", ")
+    }
+    </script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        input{
+            border-radius: 20px;
+            border: 1px solid;
+        }
+        button{
+            border-radius: 20px;
+            box-shadow:0px 4px 12px 0px rgb(63, 67, 64);
+            padding:6px;
+        }
+    </style>
+</head>
+<body>
+    <form style="background-color: rgb(186, 208, 149); border: inset 20pt darkgreen; margin:50pt; width:400px; height: 600px; padding-left:100px;padding-top:40px;" method="post" >
+     <h1>SignUp</h1>
+        <div>
+            
+            <label for="name">
+                Enter yout name
+            </label>
+            <input type="text" placeholder="xyz" autofocus>
+            <br>
+            <br>
+            <label for="mobileno">Enter your phone number</label>
+            <input type="number" required placeholder="908887xxxx">
+            <br>
+            <br>
+            <label for="dob">Enter your Date of Birth</label>
+            <input name="dob" type="date" required placeholder="Enter DOB">
+            <br>
+            <br>
+            <label for="entry">Enter the Entry time</label>
+            <input type="time" name="entry_time" required placeholder="Enter the entry time">
+            <br><br>
+        <label>Enter Email</label>
+        <input type="id" type="id" required placeholder="xyz@gmail.com">
+          <br>
+          <br>
+        <label>Your password</label>
+        <input type="password" type="password" required placeholder="123xyzABC@#*" pattern="[0-9]{7}" title="88888">
+         <br>
+         <br>
+         <label for="">Hobby
+         </label>
+         <input list="hobby">
+        </div>
+        <datalist id="hobby">
+            <option value="music"></option>
+             <option value="art"></option>
+             <option value="games"></option>
+              <option value="cooking"></option>
+               <option value="dance"></option>
+        </datalist>
+        <br><br>
+        <label>Give number to your proficiency between 1-10 </label>
+        <input type="range" max="10" min="1" name="proficiency">
+        <br><br>
+        <label>Gender</label>
+        <input type="radio" name="gender" id="male" value="male">
+        <label>Male</label>
+        <input type="radio" name="gender" id="female" value="female">
+        <label>Female</label>
+        <br><br>
+        <div>
+            <button type="reset" style="background-color: rgb(47, 47, 138); color: aliceblue; box-shadow: 1px blur #000;">Submit</button>
+            <button type="reset" style="background-color: rgb(47, 47, 138); color: aliceblue; box-shadow: 1px blur #000;">Reset</button>
+        </div>
+    </form>
+</body>
+</html>

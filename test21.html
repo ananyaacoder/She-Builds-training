@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var ar1=[1, 2, 3, 4, 5]
+        console.log(ar1);
+        ar1.push(99); //add element to the last position
+        console.log('after push', ar1);
+        var s= ar1.pop(); // remove and return the last element(position wise)
+        console.log('after pop', ar1);
+        ar1.unshift(88); // ad element at the first position
+        console.log('after shift', ar1);
+        ar1.shift(); // shift removes and returns element at the first position
+        console.log('after shift', ar1, 'shifted element is ', s);
+
+        var k=ar1.join(",")//joins each element with delimiter and returns a string
+
+    </script>
+</body>
+</html>

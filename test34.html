@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function addition(a, b){
+            return a+b;
+        }
+
+        document.write(addition(11,22))
+        document.write("<br>"+addition(11, 22, 33))// only first two arguments are considered , without rest operator "..."
+        var sum=0;
+        function addition1(a, ...b)
+        {
+            for(s of b){
+            sum=sum+s;
+        }
+        return a+sum;
+    }
+        document.write("<br>"+addition1(11, 22, 33, 44))
+
+    </script>
+</body>
+</html>

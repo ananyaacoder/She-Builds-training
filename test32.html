@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const ar1=[11, 22, 33, 44, 55]
+        ar2= ar1.filter(a=>a>22)// it is just like a filter provided and returns multiple values
+        console.log(ar2)
+
+        ar2= ar1.filter(a=> a%2==0)
+        console.log(ar2)
+
+        console.log(ar1.find(a=>a>22))//returns only one value, the first value found greater than 22
+        //using reduce function
+        var sum=ar1.reduce((a,b)=>a+b)
+        var mul=ar1.reduce((a,b)=>a*b)
+        console.log("sum is "+sum)
+        console.log("multiplication is "+mul)
+    </script>
+</body>
+</html>

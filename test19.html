@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function addition()
+        {
+            var a=document.getElementById("n1")
+            var b= document.getElementById("n2")
+            if(a=='')
+        {
+            // alert("Number 1 is blank")
+            document.getElementById('n1_err').innerHTML='number 1 is blank'
+        }
+        else if(isNaN(a))
+        {
+            document.getElementById('n1_err').innerHTML='number 1 is not a number'
+        }
+        else if(isNaN(b))
+        {
+            document.getElementById('n2_err').innerHTML='number 2 is not a number'
+        }
+        else if(b=='')
+        {
+            // alert("Number 2 is blank")
+             document.getElementById('n1_err').innerHTML='number 2 is blank'
+        }
+        else{
+            var n1= parseFloat(a)
+            var n2= parseFloat(b)
+            var r= document.getElementById('Result')
+            r.innerHTML='result is '+(n1+n2);
+        }
+        }
+        function subtraction()
+        {
+            var a= document.getElementById('n1')
+            var b= document.getElementById('n2')
+            if(a=='')
+        {
+            document.getElementById('n1_error').style.color='red'
+            document.getElementById('n1').style.solid='red'
+            document.getElementById('n1_err').innerHTML='n1 is blank'
+        }
+        else if(b=='')
+        {
+            document.getElementById('n2_error').style.color='red'
+            document.getElementById('n2').style.solid='red'
+            document.getElementById('n2_err').innerHTML='n2 is blank'
+        }
+        else if(isNaN(a))
+        {  document.getElementById('n1_error').style.color='red'
+            document.getElementById('n1').style.solid='red'
+            document.getElementById('n1_err').innerHTML='n1 is not a number'
+
+        }
+        else if(isNaN(b))
+        {  document.getElementById('n2_error').style.color='red'
+            document.getElementById('n2').style.solid='red'
+            document.getElementById('n2_err').innerHTML='n2 is not a number'
+
+        }
+        else{
+            var n1= parseFloat(a)
+            var n2=parseFloat(b)
+            if(n1>n2)
+           {document.getElementById('Result').innerHTML=n1-n2
+        }
+        else{
+            document.getElementById('Result').innerHTML=n2-n1
+        }
+    }
+        }
+        function multiplication()
+        {
+            var a= document.getElementById('n1')
+            var b= document.getElementById('n2')
+            if(a=='')
+        {
+            document.getElementById('n1_error').style.color='red'
+            document.getElementById('n1').style.solid='red'
+            document.getElementById('n1_err').innerHTML='n1 is blank'
+        }
+        else if(b=='')
+        {
+            document.getElementById('n2_error').style.color='red'
+            document.getElementById('n2').style.solid='red'
+            document.getElementById('n2_err').innerHTML='n2 is blank'
+        }
+        else if(isNaN(a))
+        {  document.getElementById('n1_error').style.color='red'
+            document.getElementById('n1').style.solid='red'
+            document.getElementById('n1_err').innerHTML='n1 is not a number'
+
+        }
+        else if(isNaN(b))
+        {  document.getElementById('n2_error').style.color='red'
+            document.getElementById('n2').style.solid='red'
+            document.getElementById('n2_err').innerHTML='n2 is not a number'
+
+        }
+        else{
+            var n1= parseFloat(a)
+            var n2=parseFloat(b)
+        document.getElementById('Result').innerHTML=n1*n2
+        
+    }
+        }
+        function division()
+        {
+            var a= document.getElementById('n1')
+            var b= document.getElementById('n2')
+            if(a=='')
+        {
+            document.getElementById('n1_err').style.color='red'
+            document.getElementById('n1').style.solid='red'
+            document.getElementById('n1_err').innerHTML='n1 is blank'
+        }
+        else if(b=='')
+        {
+            document.getElementById('n2_err').style.color='red'
+            document.getElementById('n2').style.solid='red'
+            document.getElementById('n2_err').innerHTML='n2 is blank'
+        }
+        else if(isNaN(a))
+        {  document.getElementById('n1_err').style.color='red'
+            document.getElementById('n1_err').style.solid='red'
+            document.getElementById('n1_err').innerHTML='n1 is not a number'
+
+        }
+        else if(isNaN(b))
+        {  document.getElementById('n2_err').style.color='red'
+            document.getElementById('n2').style.solid='red'
+            document.getElementById('n2_err').innerHTML='n2 is not a number'
+
+        }
+        else{
+            var n1= parseFloat(a)
+            var n2=parseFloat(b)
+         
+            document.getElementById('Result').innerHTML=n1/n2
+        }
+        }
+    </script>
+    
+    <div>
+        <label>Enter number 1</label>
+        <input id="n1" type="number">
+        <span id="n1_err"></span>
+    </div>
+    <div><label>Enter number 2</label>
+        <input type="number" id="n2">
+        <span id="n2_err"></span>
+    </div>
+    
+    <div><button onclick="addition();">ADD</button></div>
+    <div><button onclick="subtraction();">SUBTRACT</button></div>
+     <div><button onclick="multiplication();">MULTIPLY</button></div>
+      <div><button onclick="division();">DIVIDE</button></div>
+    <div><label>Result</label><label id="Result"></label></div>
+</body>
+</html>

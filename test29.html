@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const book={
+            "isbn":88787878,
+            "banme":'javascript for beginners',
+            "cost":1200,
+            displayBook(){
+                alert("book is"+JSON.stringify(book))
+            }
+        }
+        const Emplyoee=[{
+            "id": 10001,
+            "name":"Ananya Agarwal",
+            "dob": "14 feb 2007"
+        },
+        {
+            "id": 10002,
+            "name":"Shyam Sundar",
+            "dob": "3 feb 2005"
+        },
+        {
+            "id": 10003,
+            "name":"Shalini Agarwal",
+            "dob": "1 jan 2007"
+        },
+        {
+            "id": 10004,
+            "name":"Ahana Kansal",
+            "dob": "1 feb 2006"
+        },
+        {
+            "id": 10005,
+            "name":"Amita Goyal",
+            "dob": "24 march 2007"
+        },
+        {
+            "id": 10006,
+            "name":"Tanya Khandelwal",
+            "dob": "6 July 2007"
+        },
+        {
+            "id": 10007,
+            "name":"Raj Agarwal",
+            "dob": "4 jan 2005"
+        },
+        {
+            "id": 10008,
+            "name":"Saumya Garg",
+            "dob": "31 October 2006"
+        },
+        {
+            "id": 10009,
+            "name":"Rajat Gill",
+            "dob": "5 dec 2006"
+        },
+        {
+            "id": 10010,
+            "name":"Anokhi Maurya",
+            "dob": "30 June 2007"
+        },
+        {
+            "id": 10011,
+            "name":"Yash Singhal",
+            "dob": "21 sep 2005"
+        },
+        {
+            "id": 10012,
+            "name":"Avanya Sanghal",
+            "dob": "08 feb 2006"
+        }
+    ]
+        document.write("book info<p>")
+            document.write("<br>book in json format <br>"+JSON.stringify(book)+"<br>")
+            document.write("<p><br>isbn "+book.isbn)
+            document.write("<p><br>isbn "+book.banme )
+                document.write("<br>isbn "+book.cost)
+                book.displayBook()
+
+                document.write("Employees"+JSON.stringify(Emplyoee))
+                document.write("<table>")
+                    for(const emp in Emplyoee)
+                {
+                    document.write("<tr>")
+                    document.write("<td>"+emp.id+"</td>")
+                    document.write("<td>"+emp.name+"</td>")
+                    document.write("<td>"+emp.dob+"</td>")
+                    document.write("</tr>")
+
+                }
+                document.write("</table>")
+
+                // sort by name
+                Emplyoee.sort()
+                Emplyoee.sort((a,b)=>a.name.localeCompare(b.name))
+                document.write("<p> sorted by name<br>"+JSON.stringify(Emplyoee))
+                Emplyoee.forEach(emp=>{document.write("<br>"+emp)});
+                
+                var em= Emplyoee.filter(a=>a.name.endsWith("Agarwal"))
+                document.write("<p> filtered values are <br>"+JSON.stringify(em))
+                //filter by name ends with 'Agarwal' and sort
+                
+    </script>
+</body>
+</html>
